@@ -1,0 +1,16 @@
+# Gradle
+.gradle/
+build/
+
+# Runtime/output logs
+logs/
+
+# Local notes
+resume.txt
+
+# Recovered legacy Bukkit plugin source
+recovered-src/
+
+# Plugin jars and generated archives
+*.jar
+!gradle/wrapper/gradle-wrapper.jar

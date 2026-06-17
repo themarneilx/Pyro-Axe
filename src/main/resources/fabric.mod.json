@@ -1,0 +1,26 @@
+{
+	"schemaVersion": 1,
+	"id": "pyroaxe",
+	"version": "${version}",
+	"name": "PyroAxe",
+	"description": "Server-only Fabric remake of the Cosmic-style Pyro Axe.",
+	"authors": [
+		"themarneilx"
+	],
+	"license": "MIT",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.themarneilx.pyroaxe.PyroAxeMod"
+		]
+	},
+	"mixins": [
+		"pyroaxe.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~26.1.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
