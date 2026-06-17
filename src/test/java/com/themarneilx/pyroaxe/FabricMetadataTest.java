@@ -18,4 +18,15 @@ class FabricMetadataTest {
 			assertTrue(json.contains("\"environment\": \"*\""), "mod metadata must load in singleplayer and dedicated server");
 		}
 	}
+
+	@Test
+	void registersPlayerDamageMixin() throws IOException {
+		try (InputStream metadata = FabricMetadataTest.class.getResourceAsStream("/pyroaxe.mixins.json")) {
+			assertTrue(metadata != null, "pyroaxe.mixins.json should be present on the test classpath");
+
+			String json = new String(metadata.readAllBytes(), StandardCharsets.UTF_8);
+			assertTrue(json.contains("\"LivingEntityMixin\""), "living entity damage mixin should remain registered");
+			assertTrue(json.contains("\"PlayerMixin\""), "player damage mixin must cover PvP targets");
+		}
+	}
 }

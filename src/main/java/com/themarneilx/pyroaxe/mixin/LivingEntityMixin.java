@@ -3,10 +3,8 @@ package com.themarneilx.pyroaxe.mixin;
 import com.themarneilx.pyroaxe.PyroAxeItems;
 import com.themarneilx.pyroaxe.PyroAxeRules;
 import com.themarneilx.pyroaxe.PyroAxeSounds;
-import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.damagesource.DamageSource;
-import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.LivingEntity;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Unique;
@@ -35,11 +33,8 @@ public abstract class LivingEntityMixin {
 			return;
 		}
 
-		Entity attacker = source.getEntity();
-		if (attacker instanceof ServerPlayer player) {
-			PyroAxeSounds.playLegacyHitSoundsTo(player);
-		}
-
+		LivingEntity target = (LivingEntity) (Object) this;
+		PyroAxeSounds.playLegacyHitSoundsAt(level, target);
 		pyroaxe$playHitSounds = false;
 	}
 }
