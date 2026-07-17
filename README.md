@@ -1,6 +1,6 @@
 # PyroAxe
 
-Server-side Fabric remake of the Cosmic-style Pyro Axe for Minecraft 26.1.2.
+Server-side Fabric remake of the Cosmic-style Pyro Axe for Minecraft 26.2.
 
 This mod is inspired by CosmicMC's Pyro Axe.
 
@@ -49,9 +49,9 @@ For singleplayer or LAN worlds using the integrated server, install it in the cl
 
 Required:
 
-- Minecraft `26.1.2`
+- Minecraft `26.2`
 - Fabric Loader `0.19.3` or newer
-- Fabric API
+- Fabric API `0.154.2+26.2`
 - Java `25` or newer
 
 ## Building
@@ -65,7 +65,7 @@ Build the mod with:
 The compiled jar will be created in:
 
 ```text
-build/libs/pyroaxe-1.0.0.jar
+build/libs/pyroaxe-1.0.2.jar
 ```
 
 Run tests with:

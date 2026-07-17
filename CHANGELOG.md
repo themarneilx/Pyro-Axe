@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.0.2
+
+Minecraft 26.2 compatibility update.
+
+### Changed
+
+- Updated the mod to Minecraft `26.2`.
+- Updated Fabric API to `0.154.2+26.2` and Fabric Loom to `1.17`.
+- Updated the Gradle build toolchain to `9.5.1`.
+- Preserved all existing Pyro Axe commands, variants, damage, sounds, and cosmetic lightning behavior.
+
 ## 1.0.1
 
 PvP damage and hit sound fix.

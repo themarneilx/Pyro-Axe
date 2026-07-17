@@ -38,9 +38,9 @@ Requires game master permission:
 
 ## Requirements
 
-- Minecraft 26.1.2
-- Fabric Loader
-- Fabric API
+- Minecraft 26.2
+- Fabric Loader 0.19.3 or newer
+- Fabric API 0.154.2+26.2
 - Java 25+
 
 This project is inspired by CosmicMC's Pyro Axe and is not affiliated with CosmicMC.
