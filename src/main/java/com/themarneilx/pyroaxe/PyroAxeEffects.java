@@ -6,7 +6,7 @@ import java.util.concurrent.atomic.AtomicInteger;
 import net.minecraft.network.protocol.game.ClientboundAddEntityPacket;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
-import net.minecraft.world.entity.EntityType;
+import net.minecraft.world.entity.EntityTypes;
 import net.minecraft.world.phys.Vec3;
 
 public final class PyroAxeEffects {
@@ -43,7 +43,7 @@ public final class PyroAxeEffects {
 				z,
 				0.0F,
 				0.0F,
-				EntityType.LIGHTNING_BOLT,
+				EntityTypes.LIGHTNING_BOLT,
 				0,
 				Vec3.ZERO,
 				0.0D

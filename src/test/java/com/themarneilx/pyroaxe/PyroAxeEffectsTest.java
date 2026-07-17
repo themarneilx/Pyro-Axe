@@ -9,7 +9,7 @@ import java.util.UUID;
 import net.minecraft.SharedConstants;
 import net.minecraft.network.protocol.game.ClientboundAddEntityPacket;
 import net.minecraft.server.Bootstrap;
-import net.minecraft.world.entity.EntityType;
+import net.minecraft.world.entity.EntityTypes;
 import net.minecraft.world.phys.Vec3;
 import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.Test;
@@ -29,7 +29,7 @@ class PyroAxeEffectsTest {
 
 		assertEquals(42, packet.getId());
 		assertEquals(uuid, packet.getUUID());
-		assertSame(EntityType.LIGHTNING_BOLT, packet.getType());
+		assertSame(EntityTypes.LIGHTNING_BOLT, packet.getType());
 		assertEquals(1.0D, packet.getX(), 0.0001D);
 		assertEquals(2.0D, packet.getY(), 0.0001D);
 		assertEquals(3.0D, packet.getZ(), 0.0001D);
